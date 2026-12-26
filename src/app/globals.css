@@ -45,6 +45,13 @@ body {
   min-height: 100vh;
 }
 
+@media (any-pointer: fine) {
+  body.has-custom-cursor,
+  body.has-custom-cursor * {
+    cursor: none !important;
+  }
+}
+
 ::selection {
   background: #7C3AED;
   color: #FFFFFF;

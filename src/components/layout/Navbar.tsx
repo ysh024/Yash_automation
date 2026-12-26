@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useLayoutEffect, useRef, useCallback } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { navItems } from "@/data/navigation";
@@ -15,6 +15,53 @@ export function Navbar() {
   const pathname = usePathname();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [hoveredHref, setHoveredHref] = useState<string | null>(null);
+  const [pillRect, setPillRect] = useState<{
+    left: number;
+    top: number;
+    width: number;
+    height: number;
+  } | null>(null);
+
+  const navRef = useRef<HTMLElement | null>(null);
+  const itemRefs = useRef<Record<string, HTMLAnchorElement | null>>({});
+
+  const activeItem = navItems.find(
+    (item) => pathname === item.href || (item.href !== "/" && pathname.startsWith(item.href))
+  );
+  const targetHref = hoveredHref ?? activeItem?.href ?? null;
+
+  const updatePillPosition = useCallback(() => {
+    if (!targetHref) {
+      setPillRect(null);
+      return;
+    }
+    const el = itemRefs.current[targetHref];
+    if (!el) return;
+
+    setPillRect({
+      left: el.offsetLeft,
+      top: el.offsetTop,
+      width: el.offsetWidth,
+      height: el.offsetHeight,
+    });
+  }, [targetHref]);
+
+  useLayoutEffect(() => {
+    updatePillPosition();
+  }, [updatePillPosition]);
+
+  useEffect(() => {
+    const navEl = navRef.current;
+    if (!navEl || typeof ResizeObserver === "undefined") return;
+    const observer = new ResizeObserver(() => updatePillPosition());
+    observer.observe(navEl);
+    window.addEventListener("resize", updatePillPosition);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", updatePillPosition);
+    };
+  }, [updatePillPosition]);
 
   // Smooth scroll progress tracking
   const { scrollYProgress } = useScroll();
@@ -58,25 +105,45 @@ export function Navbar() {
           </Link>
 
           {/* Centered Floating Nav Pills */}
-          <nav className="hidden md:flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#14131C]/90 border border-[#262436] backdrop-blur-xl shadow-lg">
+          <nav
+            ref={navRef}
+            onMouseLeave={() => setHoveredHref(null)}
+            className="relative hidden md:flex items-center gap-1 px-2 py-1.5 rounded-full bg-[#14131C]/90 border border-[#262436] backdrop-blur-xl shadow-lg"
+          >
+            {pillRect && (
+              <motion.div
+                aria-hidden="true"
+                initial={false}
+                animate={{
+                  x: pillRect.left,
+                  y: pillRect.top,
+                  width: pillRect.width,
+                  height: pillRect.height,
+                }}
+                transition={{ type: "spring", stiffness: 420, damping: 34, mass: 0.8 }}
+                className="pointer-events-none absolute top-0 left-0 rounded-full bg-[#251545] border border-[#58399E] shadow-[0_0_20px_rgba(124,58,237,0.28)]"
+              />
+            )}
             {navItems.map((item) => {
               const isActive = pathname === item.href || (item.href !== "/" && pathname.startsWith(item.href));
+              const isHighlighted = targetHref === item.href;
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`relative px-4 py-1.5 text-xs sm:text-sm font-medium transition-colors rounded-full ${
-                    isActive ? "text-white font-semibold" : "text-zinc-400 hover:text-zinc-100"
+                  ref={(el) => {
+                    itemRefs.current[item.href] = el;
+                  }}
+                  onMouseEnter={() => setHoveredHref(item.href)}
+                  onFocus={() => setHoveredHref(item.href)}
+                  onBlur={() => setHoveredHref(null)}
+                  className={`relative z-10 px-4 py-1.5 text-xs sm:text-sm font-medium transition-colors rounded-full ${
+                    isHighlighted || isActive
+                      ? "text-white"
+                      : "text-zinc-400 hover:text-zinc-100"
                   }`}
                 >
-                  {isActive && (
-                    <motion.div
-                      layoutId="activeNavTab"
-                      className="absolute inset-0 bg-[#251545] border border-[#58399E] rounded-full"
-                      transition={{ type: "spring", stiffness: 400, damping: 30 }}
-                    />
-                  )}
-                  <span className="relative z-10">{item.label}</span>
+                  {item.label}
                 </Link>
               );
             })}
