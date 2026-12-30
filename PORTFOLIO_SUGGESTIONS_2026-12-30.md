@@ -1,5 +1,8 @@
 # Portfolio Upgrade Suggestions & Asset Checklist
 
+> **Date:** 2026-12-30  
+> **Status:** **NOT IMPLEMENTED** — Pending real screenshots & live demo URLs.
+
 Track pending upgrades for **Yash's Portfolio (`yash-portfolio`)**.  
 Whenever you've collected screenshots and live demo URLs, fill in the table below (or share them in chat) and we'll apply everything in one pass.
 
