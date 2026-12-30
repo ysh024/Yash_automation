@@ -1,0 +1,20 @@
+<svg width="800" height="450" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" fill="#100B1A"/>
+  <circle cx="240" cy="240" r="220" fill="#8B5CF6" opacity="0.24"/>
+  <rect x="52" y="42" width="696" height="366" rx="18" fill="#181229" stroke="#3B2B63" stroke-width="1.5"/>
+  <text x="84" y="88" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="22" font-weight="800">HTML → MP4 Offline Studio</text>
+  <text x="84" y="114" fill="#C4B5FD" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Deterministic Browser Video Renderer + Zero-Dependency MCP Server</text>
+  <g transform="translate(84,148)">
+    <rect x="0" y="0" width="290" height="190" rx="14" fill="#0F0B1A" stroke="#5B21B6"/>
+    <text x="20" y="34" fill="#A78BFA" font-family="system-ui, sans-serif" font-size="12" font-weight="700">&lt;animation.html /&gt;</text>
+    <rect x="20" y="54" width="210" height="10" rx="5" fill="#4C1D95"/>
+    <rect x="20" y="74" width="160" height="10" rx="5" fill="#6D28D9"/>
+    <rect x="20" y="94" width="230" height="10" rx="5" fill="#5B21B6"/>
+    <rect x="20" y="130" width="120" height="34" rx="8" fill="#7C3AED"/>
+    <text x="80" y="152" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Virtual Clock</text>
+    <rect x="318" y="0" width="314" height="190" rx="14" fill="#0F0B1A" stroke="#EC4899"/>
+    <polygon points="452,66 452,118 498,92" fill="#F472B6"/>
+    <text x="475" y="150" fill="#FCE7F3" font-family="system-ui, sans-serif" font-size="15" font-weight="800" text-anchor="middle">output.mp4 (H.264 · 60 FPS)</text>
+    <text x="475" y="172" fill="#F9A8D4" font-family="system-ui, sans-serif" font-size="11" font-weight="600" text-anchor="middle">9:16 Reels · 16:9 YouTube · AAC Audio</text>
+  </g>
+</svg>

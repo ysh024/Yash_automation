@@ -1,0 +1,26 @@
+<svg width="800" height="450" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" fill="#091318"/>
+  <circle cx="640" cy="110" r="210" fill="#0284C7" opacity="0.22"/>
+  <rect x="52" y="42" width="696" height="366" rx="18" fill="#0F1C24" stroke="#1E3A4C" stroke-width="1.5"/>
+  <text x="84" y="88" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="22" font-weight="800">DocuCollect</text>
+  <text x="234" y="87" fill="#7DD3FC" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Client Document Portal for CAs &amp; Law Firms</text>
+  <g transform="translate(84,120)">
+    <rect x="0" y="0" width="380" height="248" rx="14" fill="#162834" stroke="#254A61"/>
+    <text x="22" y="34" fill="#E0F2FE" font-family="system-ui, sans-serif" font-size="13" font-weight="700">ITR Filing Checklist · Zero-Login Link</text>
+    <rect x="22" y="54" width="336" height="42" rx="9" fill="#0F2029" stroke="#10B981"/>
+    <text x="38" y="79" fill="#A7F3D0" font-family="system-ui, sans-serif" font-size="12" font-weight="600">✓  PAN Card (Verified)</text>
+    <rect x="22" y="108" width="336" height="42" rx="9" fill="#0F2029" stroke="#10B981"/>
+    <text x="38" y="133" fill="#A7F3D0" font-family="system-ui, sans-serif" font-size="12" font-weight="600">✓  Form 16 PDF (Approved)</text>
+    <rect x="22" y="162" width="336" height="42" rx="9" fill="#0F2029" stroke="#F59E0B"/>
+    <text x="38" y="187" fill="#FDE68A" font-family="system-ui, sans-serif" font-size="12" font-weight="600">•  Bank Statement (Awaiting Upload)</text>
+    <text x="22" y="228" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">Auto-purge retention: 30 days after verification</text>
+    <rect x="404" y="0" width="228" height="248" rx="14" fill="#13232D" stroke="#254A61"/>
+    <text x="424" y="36" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="14" font-weight="700">1-Click WhatsApp</text>
+    <text x="424" y="60" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">Send encrypted upload</text>
+    <text x="424" y="78" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">links with no passwords</text>
+    <rect x="424" y="110" width="188" height="44" rx="10" fill="#0284C7"/>
+    <text x="518" y="137" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Share Upload Link</text>
+    <rect x="424" y="168" width="188" height="44" rx="10" fill="#065F46"/>
+    <text x="518" y="195" fill="#D1FAE5" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Verify &amp; Approve</text>
+  </g>
+</svg>

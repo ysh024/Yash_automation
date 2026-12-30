@@ -62,9 +62,9 @@ export const siteConfig: SiteConfig = {
     }
   ],
   stats: [
+    { label: "Projects Shipped", value: "10+" },
     { label: "Turnaround Time", value: "3 - 7 Days" },
     { label: "Mobile Speed", value: "100% Fast" },
-    { label: "WhatsApp Ready", value: "Included" },
     { label: "Direct Support", value: "1-on-1" }
   ]
 };

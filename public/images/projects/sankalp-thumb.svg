@@ -1,0 +1,66 @@
+<svg width="800" height="450" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" fill="#0B1613"/>
+  <circle cx="620" cy="120" r="220" fill="#047857" opacity="0.22"/>
+  <rect x="52" y="42" width="696" height="366" rx="18" fill="#111F1B" stroke="#1F3B33" stroke-width="1.5"/>
+  <rect x="52" y="42" width="696" height="50" rx="18" fill="#0F1E19"/>
+  <rect x="76" y="54" width="26" height="26" rx="8" fill="#059669"/>
+  <text x="114" y="72" fill="#ECFDF5" font-family="system-ui, sans-serif" font-size="14" font-weight="800">SANKALP STUDY LIBRARY</text>
+  <rect x="612" y="57" width="112" height="22" rx="11" fill="#064E3B"/>
+  <text x="668" y="72" fill="#6EE7B7" font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle">LIVE · 72 SEATS</text>
+  <!-- 4 rows of colored seats -->
+  <g transform="translate(82,124)">
+    <text x="0" y="0" fill="#6EE7B7" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">HALL BLUEPRINT · 4 × 18</text>
+    <g transform="translate(0,18)">
+      <rect x="0" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="38" y="0" width="32" height="44" rx="6" fill="#78350F" stroke="#F59E0B"/>
+      <rect x="76" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="114" y="0" width="32" height="44" rx="6" fill="#132520" stroke="#10B981" stroke-dasharray="3 2"/>
+      <rect x="152" y="0" width="32" height="44" rx="6" fill="#B91C1C"/>
+      <rect x="190" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="228" y="0" width="32" height="44" rx="6" fill="#132520" stroke="#10B981" stroke-dasharray="3 2"/>
+      <rect x="266" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="304" y="0" width="32" height="44" rx="6" fill="#78350F" stroke="#F59E0B"/>
+      <rect x="342" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="380" y="0" width="32" height="44" rx="6" fill="#132520" stroke="#10B981" stroke-dasharray="3 2"/>
+      <rect x="418" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="456" y="0" width="32" height="44" rx="6" fill="#B91C1C"/>
+      <rect x="494" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="532" y="0" width="32" height="44" rx="6" fill="#132520" stroke="#10B981" stroke-dasharray="3 2"/>
+      <rect x="570" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="608" y="0" width="28" height="44" rx="6" fill="#1E293B" stroke="#475569" stroke-dasharray="3 2"/>
+    </g>
+    <rect x="0" y="80" width="636" height="12" rx="4" fill="#5A422C" stroke="#8C6B4A"/>
+    <g transform="translate(0,108)">
+      <rect x="0" y="0" width="32" height="44" rx="6" fill="#132520" stroke="#10B981" stroke-dasharray="3 2"/>
+      <rect x="38" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="76" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="114" y="0" width="32" height="44" rx="6" fill="#B91C1C"/>
+      <rect x="152" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="190" y="0" width="32" height="44" rx="6" fill="#78350F" stroke="#F59E0B"/>
+      <rect x="228" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="266" y="0" width="32" height="44" rx="6" fill="#132520" stroke="#10B981" stroke-dasharray="3 2"/>
+      <rect x="304" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="342" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="380" y="0" width="32" height="44" rx="6" fill="#78350F" stroke="#F59E0B"/>
+      <rect x="418" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="456" y="0" width="32" height="44" rx="6" fill="#132520" stroke="#10B981" stroke-dasharray="3 2"/>
+      <rect x="494" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="532" y="0" width="32" height="44" rx="6" fill="#B91C1C"/>
+      <rect x="570" y="0" width="32" height="44" rx="6" fill="#1E3A5F" stroke="#3B82F6"/>
+      <rect x="608" y="0" width="28" height="44" rx="6" fill="#132520" stroke="#10B981" stroke-dasharray="3 2"/>
+    </g>
+    <g transform="translate(0,180)">
+      <rect x="0" y="0" width="148" height="58" rx="12" fill="#0F1E19" stroke="#1F3B33"/>
+      <text x="16" y="24" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="10" font-weight="600">OCCUPIED</text>
+      <text x="16" y="46" fill="#ECFDF5" font-family="system-ui, sans-serif" font-size="20" font-weight="800">43 / 71</text>
+      <rect x="162" y="0" width="148" height="58" rx="12" fill="#0F1E19" stroke="#1F3B33"/>
+      <text x="178" y="24" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="10" font-weight="600">MONTHLY</text>
+      <text x="178" y="46" fill="#34D399" font-family="system-ui, sans-serif" font-size="20" font-weight="800">₹34,400</text>
+      <rect x="324" y="0" width="148" height="58" rx="12" fill="#0F1E19" stroke="#1F3B33"/>
+      <text x="340" y="24" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="10" font-weight="600">BACKEND</text>
+      <text x="340" y="46" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Neon Postgres</text>
+      <rect x="486" y="0" width="150" height="58" rx="12" fill="#047857"/>
+      <text x="561" y="34" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle">1-Page A5 Receipts</text>
+    </g>
+  </g>
+</svg>

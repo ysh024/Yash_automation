@@ -1,0 +1,27 @@
+<svg width="800" height="450" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" fill="#120B0B"/>
+  <circle cx="620" cy="140" r="210" fill="#EF4444" opacity="0.24"/>
+  <rect x="52" y="42" width="696" height="366" rx="18" fill="#1C1414" stroke="#3F2424" stroke-width="1.5"/>
+  <text x="84" y="96" fill="#FEF2F2" font-family="system-ui, sans-serif" font-size="26" font-weight="900" letter-spacing="1">IRONCORE FITNESS</text>
+  <text x="84" y="122" fill="#FCA5A5" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Indirapuram · Raj Nagar Extension · Vaishali</text>
+  <g transform="translate(84,158)">
+    <rect x="0" y="0" width="198" height="194" rx="14" fill="#261818" stroke="#4D2929"/>
+    <text x="20" y="38" fill="#FCA5A5" font-family="system-ui, sans-serif" font-size="12" font-weight="800">TRIAL PASS</text>
+    <text x="20" y="84" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="28" font-weight="900">3 Days</text>
+    <text x="20" y="112" fill="#FECACA" font-family="system-ui, sans-serif" font-size="13">Free Booking Flow</text>
+    <rect x="20" y="138" width="158" height="36" rx="8" fill="#DC2626"/>
+    <text x="99" y="161" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Claim Pass</text>
+    <rect x="218" y="0" width="198" height="194" rx="14" fill="#261818" stroke="#4D2929"/>
+    <text x="238" y="38" fill="#FDE68A" font-family="system-ui, sans-serif" font-size="12" font-weight="800">PLANS &amp; UPI</text>
+    <text x="238" y="84" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="24" font-weight="900">Razorpay</text>
+    <text x="238" y="112" fill="#E5E7EB" font-family="system-ui, sans-serif" font-size="13">Instant Checkout</text>
+    <rect x="238" y="138" width="158" height="36" rx="8" fill="#374151"/>
+    <text x="317" y="161" fill="#F9FAFB" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Next.js 16</text>
+    <rect x="436" y="0" width="196" height="194" rx="14" fill="#261818" stroke="#4D2929"/>
+    <text x="456" y="38" fill="#86EFAC" font-family="system-ui, sans-serif" font-size="12" font-weight="800">SCHEDULES</text>
+    <text x="456" y="84" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="24" font-weight="900">3 Branches</text>
+    <text x="456" y="112" fill="#E5E7EB" font-family="system-ui, sans-serif" font-size="13">Trainers &amp; Classes</text>
+    <rect x="456" y="138" width="156" height="36" rx="8" fill="#374151"/>
+    <text x="534" y="161" fill="#F9FAFB" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Zod + Forms</text>
+  </g>
+</svg>
